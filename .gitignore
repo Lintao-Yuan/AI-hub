@@ -1,0 +1,102 @@
+# Skills Hub
+
+# === 归档 ===
+_archive/
+
+# === AI 工具目录（npx skills 项目级安装产生）===
+.agents/
+.adal/
+.augment/
+.codebuddy/
+.commandcode/
+.continue/
+.cortex/
+.crush/
+.factory/
+.goose/
+.iflow/
+.junie/
+.kilocode/
+.kiro/
+.kode/
+.mcpjam/
+.mux/
+.neovate/
+.openhands/
+.pi/
+.pochi/
+.qoder/
+.qwen/
+.roo/
+.trae/
+.vibe/
+.windsurf/
+.zencoder/
+skills-lock.json
+
+# === Claude Code ===
+.claude/
+
+# === 系统文件 ===
+.DS_Store
+*.DS_Store
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# === Node.js ===
+node_modules/
+dist/
+.next/
+*.tgz
+tsconfig.tsbuildinfo
+
+# === 环境变量和密钥 ===
+.env
+.env.*
+!.env.example
+
+# === 日志和临时文件 ===
+*.log
+*.tmp
+*.zip
+
+# === 运行时 ===
+pids/*.pid
+logs/*.log
+*.db
+*.db-shm
+*.db-wal
+*.db.backup-*
+*.db.pre-*
+
+# === Demo / 探索代码 ===
+mcp-deploy-demo/
+
+# === User-uploaded assets (app icons etc.) ===
+backend/data/uploads/
+
+# === Skill files storage (runtime artifact) ===
+backend/data/storage/
+
+# === DB backups (timestamped) ===
+backend/data/*.db.bak-*
+
+# === 旧版列表页归档(refactor 前的实现) ===
+frontend/_legacy/
+
+# === playwright MCP snapshots/logs ===
+.playwright-mcp/
+
+# === design references (not source code) ===
+aitmpl-plugins.png
+frontend/public/design-demo.html
+
+# === local-only working data (SSH dumps, throwaway scripts) ===
+.local/
